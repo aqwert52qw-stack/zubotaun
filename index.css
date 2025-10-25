@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+git init
+git add .
+git commit -m "Зуботаун сайт"
+git branch -M main
+git remote add origin https://github.com/aqwert52qw-stack/zubotaun-site.git
+git push -u origin main
